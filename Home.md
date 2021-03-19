@@ -17,3 +17,4 @@ __Self-contained Boilerplate Scope__
 
 ### References
 [Markdown Quick Ref](https://markdown-it.github.io/)
+[markdown-reference](https://docs.microsoft.com/en-us/contribute/markdown-reference)
