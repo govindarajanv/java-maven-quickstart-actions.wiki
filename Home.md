@@ -16,5 +16,5 @@ __Self-contained Boilerplate Scope__
 ![Pipeline Templates](https://docs.github.com/assets/images/help/settings/actions-create-starter-workflow.png)
 
 ### References
-[Markdown Quick Ref](https://markdown-it.github.io/)
-[markdown-reference](https://docs.microsoft.com/en-us/contribute/markdown-reference)
+* [Markdown Quick Ref](https://markdown-it.github.io/)
+* [markdown-reference](https://docs.microsoft.com/en-us/contribute/markdown-reference)
